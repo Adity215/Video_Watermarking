@@ -1,0 +1,11 @@
+opencv-python==4.8.1.78
+numpy==1.24.3
+PyWavelets==1.4.1
+scipy==1.11.1
+matplotlib==3.7.1
+Pillow==10.0.0
+scikit-image==0.21.0
+tqdm==4.65.0
+ffmpeg-python==0.2.0
+imageio==2.31.1
+imageio-ffmpeg==0.4.8
